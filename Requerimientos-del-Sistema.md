@@ -15,14 +15,14 @@ En la siguiente tabla se muestra la lista de requerimientos funcionales del Sist
 
 |ID. Requerimiento|Nombre del Requerimiento|Descripción del Requerimiento|
 |:--|:--|:--|
-|RF-01|{Nombre}||
-|RF-02|{Nombre}||
-|RF-03|{Nombre}||
-|RF-04|{Nombre}||
-|RF-05|{Nombre}||
-|RF-06|{Nombre}||
-|RF-07|{Nombre}||
-|RF-08|{Nombre}||
+|RF-01|{Nombre}|El sistema debe poder simular una cadena de producción de tres piezas diferentes. Pieza A, B y C del siguiente modo: `Pieza A I1-->M1-->M2-->O1` o `Pieza A I1-->M3-->M4-->O1`; `Pieza B I2-->M2-->O2`; `Pieza C I3-->M4-->M3-->O3`|
+|RF-02|{Nombre}|El sistema debe llevar la cuenta de la cantidad de piezas sin procesar en las entradas I1 I2 e I3 por separado.|
+|RF-03|{Nombre}|El sistema debe llevar la cuenta de la cantidad de piezas procesadas en las salidas O1 O2 y O3  por separado.|
+|RF-04|{Nombre}|El sistema no debe permitir que se cargue una pieza en una máquina que ya contiene una pieza.|
+|RF-05|{Nombre}|El sistema debe prohibir que una pieza proveniente de la entrada Ii termine en una salida distinta a la Oi.|
+|RF-06|{Nombre}|Cada robot debe poder mover una pieza de una maquina a otra.|
+|RF-07|{Nombre}|Cada robot  debe poder mover una pieza de una maquina al deposito de salida.|
+|RF-08|{Nombre}|El sistema no debe requerirle a robots mover piezas fuera de su alcance.|
 |RF-09|{Nombre}||
 |RF-10|{Nombre}||
 |RF-11|{Nombre}||
