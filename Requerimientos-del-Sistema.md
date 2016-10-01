@@ -1,0 +1,54 @@
+<H3 align=center>Definición de Requerimientos del Sistema</H3>
+<H5 align=center>En este apartado se presentarán los requerimientos funcionales y no funcionales que deberán ser satisfechos por el sistema.</H5>
+
+--
+|<H5 align=center>Índice</H5>
+|:--|
+|[Requisitos Funcionales](#1)|
+|[Requisitos No Funcionales](#2)|
+|[Matriz de trazabilidad](#3)|
+
+--
+<a name="1"></a>
+<H4>Requisitos Funcionales</H4>
+En la siguiente tabla se muestra la lista de requerimientos funcionales del Sistema de Manufacturación Robotizado. Cada requisito contiene un identificador donde las dos primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. Las columnas nombre y descripción definen el requisito.
+
+|ID. Requerimiento|Nombre del Requerimiento|Descripción del Requerimiento|
+|:--|:--|:--|
+|RF-01|{Nombre}||
+|RF-02|{Nombre}||
+|RF-03|{Nombre}||
+|RF-04|{Nombre}||
+|RF-05|{Nombre}||
+|RF-06|{Nombre}||
+|RF-07|{Nombre}||
+|RF-08|{Nombre}||
+|RF-09|{Nombre}||
+|RF-10|{Nombre}||
+|RF-11|{Nombre}||
+|RF-12|{Nombre}||
+
+--
+<a name="2"></a>
+<H4>Requisitos No Funcionales</H4>
+En la siguiente tabla se muestra la lista de requerimientos no funcionales que condicionan el desarrollo del sistema de Manufacturación Robotizado. Cada requisito contiene un identificador donde las tres primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. La columna descripción define el requerimiento.
+
+|ID. Requerimiento|Descripción del Requerimiento|
+|:--|:--|
+|RNF-01|{texto}|
+
+--
+<a name="3"></a>
+<H4>Matriz de requerimientos</H4>
+
+En esta sección se presenta la matriz de rastreabilidad de requerimientos y la matriz de trazabilidad de requisitos con casos de usos.
+Debido al tamaño de las mismas, y al hecho de que a medida que el proyecto avanza éste pueden sufrir modificaciones (como ser: requerimientos que cambian de estado, aparecen nuevas versiones de requisitos, etc), las matrices se encuentran en el siguiente documento online:
+[matriz de trazabilidad]()  
+
+El documento presenta las siguientes secciones, separadas en pestañas:
+* Matriz de requerimientos: Esta es la matriz de rastreabilidad de requerimientos. Aquí se detallan los requerimientos del sistema, se les asigna un código, y se detalla información como ser estado, prioridad, versión, etc.
+* Instrucciones: Se muestran las instrucciones de llenado para la matriz de requerimientos.
+* Matriz de requerimientos y casos de uso: Aquí se encuentra la matriz de trazabilidad entre casos de uso y requerimientos. Tanto los requerimientos como los casos de uso se identifican por un código asignado a cada uno.
+* Casos de uso: Sección donde se especifican los casos de uso, y sus códigos de identificación asignados.
+
+---
