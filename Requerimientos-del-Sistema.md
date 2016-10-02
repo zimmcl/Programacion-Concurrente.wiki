@@ -11,7 +11,7 @@
 --
 <a name="1"></a>
 <H4>Requisitos Funcionales</H4>
-En la siguiente tabla se muestra la lista de requerimientos funcionales del Sistema de Manufacturación Robotizado. Cada requisito contiene un identificador donde las dos primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. Las columnas nombre y descripción definen el requisito.
+<p align="justify">En la siguiente tabla se muestra la lista de requerimientos funcionales del Sistema de Manufacturación Robotizado. Cada requisito contiene un identificador donde las dos primeras letras identifican que es un requisito funcional y un número que corresponde a la secuencia de los requisitos. Las columnas nombre y descripción definen el requisito.</p>
 
 |ID. Requerimiento|Nombre del Requerimiento|Descripción del Requerimiento|
 |:--|:--|:--|
@@ -23,10 +23,9 @@ En la siguiente tabla se muestra la lista de requerimientos funcionales del Sist
 |RF-06|{Nombre}|Cada robot debe poder mover una pieza de una maquina a otra.|
 |RF-07|{Nombre}|Cada robot  debe poder mover una pieza de una maquina al deposito de salida.|
 |RF-08|{Nombre}|El sistema no debe requerirle a robots mover piezas fuera de su alcance.|
-|RF-09|{Nombre}||
-|RF-10|{Nombre}||
-|RF-11|{Nombre}||
-|RF-12|{Nombre}||
+|RF-09|{Nombre}|El robot R1 sirve a I1, M1, M2, M3, M4, O1|
+|RF-10|{Nombre}|El robot R2 sirve a I2, M2, O2|
+|RF-11|{Nombre}|El robot R3 sirve a I3, M3, M4, O3|
 
 --
 <a name="2"></a>
@@ -35,7 +34,7 @@ En la siguiente tabla se muestra la lista de requerimientos no funcionales que c
 
 |ID. Requerimiento|Descripción del Requerimiento|
 |:--|:--|
-|RNF-01|{texto}|
+|RNF-01|El sistema debe ser desasollado en lenguaje java.|
 
 --
 <a name="3"></a>
