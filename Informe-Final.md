@@ -115,7 +115,7 @@
         <td width="10%" align=center>p35</td>
         <td width="40%" align=left>Pieza C procesada en posesión de R1</td>
         <td width="10%" align=center>t36</td>
-        <td width="40%" align=left>Desplazamiento de Pieza C a deposito O3 por parte de R1</td>
+        <td width="40%" align=left>Desplazamiento de Pieza C a deposito O3 por parte de R1</td></table>
    
 ###Recursos
 |Plaza|Descripción|
