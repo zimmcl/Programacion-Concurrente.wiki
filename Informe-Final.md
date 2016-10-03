@@ -117,5 +117,15 @@
         <td width="10%" align=center>t36</td>
         <td width="40%" align=left>Desplazamiento de Pieza C a deposito O3 por parte de R1</td>
    
+###Recursos
+|Plaza|Descripción|
+|:--:|:--|
+|m1|Máquina 1|
+|m2|Máquina 2|
+|m3|Máquina 3|
+|m4|Máquina 4|
+|r1|Robot 1|
+|r2|Robot 2|
+|r3|Robot 3|
 
 
