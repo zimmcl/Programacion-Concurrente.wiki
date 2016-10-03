@@ -17,3 +17,4 @@
 |<p align=center>Versión</p>|<p align=center>Fecha</p>|<p align=center>Cambio</p>|
 | :-------------- | :------- |:--------| 
 | 1.0.0  | 30/09/2016  | Configuración inicial. Enunciado del problema  |
+| 1.1.0  | 2/10/2016  | Se agrego sección de Requerimientos. Se agrego Cuadro de Plazas/Transiciones en Informe Final |
