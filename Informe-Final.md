@@ -128,4 +128,7 @@
 |r<sub>2</sub>|Robot 2|
 |r<sub>3</sub>|Robot 3|
 
-
+###Plazas de control
+|:--:|:--|
+|c<sub>1</sub>|Control 1|
+|c<sub>2</sub>|Control 2|
