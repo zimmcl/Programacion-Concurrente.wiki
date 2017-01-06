@@ -129,6 +129,7 @@
 |r<sub>3</sub>|Robot 3|
 
 ###Plazas de control
+|Plaza|Descripción|
 |:--:|:--|
 |c<sub>1</sub>|Control 1|
 |c<sub>2</sub>|Control 2|
