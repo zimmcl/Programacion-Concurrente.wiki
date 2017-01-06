@@ -7,125 +7,125 @@
         <td width="10%" align=center><b>Transición</b></td>
         <td width="40%" align=center><b>Descripción</b></td>
     <tr valign="top">
-        <td width="10%" align=center>p10</td>
-        <td width="40%" align=left>Pieza A esperando en deposito de entrada I1 | Pieza A procesada en deposito de salida O1</td>
-        <td width="10%" align=center>t10</td>
-        <td width="40%" align=left>Selección de Pieza A de deposito I1 por R1</td>
+        <td width="10%" align=center>p<sub>10</sub></td>
+        <td width="40%" align=left>Pieza A esperando en deposito de entrada I<sub>1</sub> | Pieza A procesada en deposito de salida O<sub>1</sub></td>
+        <td width="10%" align=center>t<sub>10</sub></td>
+        <td width="40%" align=left>Selección de Pieza A de deposito I<sub>1</sub> por R<sub>1</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p11</td>
-        <td width="40%" align=left>Pieza A en posesión de R1</td>
-        <td width="10%" align=center>t11</td>
-        <td width="40%" align=left>Carga de Pieza A en M1 por R1 para Procesamiento 1</td>
+        <td width="10%" align=center>p<sub>11</sub></td>
+        <td width="40%" align=left>Pieza A en posesión de R<sub>1</sub></td>
+        <td width="10%" align=center>t<sub>11</sub></td>
+        <td width="40%" align=left>Carga de Pieza A en M<sub>1</sub> por R<sub>1</sub> para Procesamiento 1</td>
     <tr valign="top">
-        <td width="10%" align=center>p12</td>
-        <td width="40%" align=left>Pieza A en máquina M1 en Procesamiento 1</td>
-        <td width="10%" align=center>t12</td>
-        <td width="40%" align=left>Carga de Pieza A en M3 por R1 para Procesamiento 1</td>
+        <td width="10%" align=center>p<sub>12</sub></td>
+        <td width="40%" align=left>Pieza A en máquina M<sub>1</sub> en Procesamiento 1</td>
+        <td width="10%" align=center>t<sub>12</sub></td>
+        <td width="40%" align=left>Carga de Pieza A en M<sub>3</sub> por R<sub>1</sub> para Procesamiento 1</td>
     <tr valign="top">
-        <td width="10%" align=center>p13</td>
-        <td width="40%" align=left>Pieza A en máquina M3 en Procesamiento 1</td>
-        <td width="10%" align=center>t13</td>
-        <td width="40%" align=left>Toma de Pieza A procesada de M1 por parte de R2</td>
+        <td width="10%" align=center>p<sub>13</sub></td>
+        <td width="40%" align=left>Pieza A en máquina M<sub>3</sub> en Procesamiento 1</td>
+        <td width="10%" align=center>t<sub>13</sub></td>
+        <td width="40%" align=left>Toma de Pieza A procesada de M<sub>1</sub> por parte de R<sub>2</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p14</td>
-        <td width="40%" align=left>Pieza A procesada en posesión de R2</td>
-        <td width="10%" align=center>t14</td>
-        <td width="40%" align=left>Toma de Pieza A procesada de M3 por parte de R2</td>
+        <td width="10%" align=center>p<sub>14</sub></td>
+        <td width="40%" align=left>Pieza A procesada en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>14</sub></td>
+        <td width="40%" align=left>Toma de Pieza A procesada de M<sub>3</sub> por parte de R<sub>2</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p15</td>
-        <td width="40%" align=left>Pieza A procesada en posesión de R2</td>
-        <td width="10%" align=center>t15</td>
-        <td width="40%" align=left>Carga de Pieza A en M2 por R2 para Procesamiento 2</td>
+        <td width="10%" align=center>p<sub>15</sub></td>
+        <td width="40%" align=left>Pieza A procesada en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>15</sub></td>
+        <td width="40%" align=left>Carga de Pieza A en M<sub>2</sub> por R<sub>2</sub> para Procesamiento 2</td>
     <tr valign="top">
-        <td width="10%" align=center>p16</td>
-        <td width="40%" align=left>Pieza A en máquina M2 en Procesamiento 2</td>
-        <td width="10%" align=center>t16</td>
-        <td width="40%" align=left>Carga de Pieza A en M4 por R2 para Procesamiento 2</td>
+        <td width="10%" align=center>p<sub>16</sub></td>
+        <td width="40%" align=left>Pieza A en máquina M<sub>2</sub> en Procesamiento 2</td>
+        <td width="10%" align=center>t<sub>16</sub></td>
+        <td width="40%" align=left>Carga de Pieza A en M<sub>4</sub> por R<sub>2</sub> para Procesamiento 2</td>
     <tr valign="top">
-        <td width="10%" align=center>p17</td>
-        <td width="40%" align=left>Pieza A en máquina M4 en Procesamiento 2</td>
-        <td width="10%" align=center>t17</td>
-        <td width="40%" align=left>Toma de Pieza A procesada de M2 por parte de R3</td>
+        <td width="10%" align=center>p<sub>17</sub></td>
+        <td width="40%" align=left>Pieza A en máquina M<sub>4</sub> en Procesamiento 2</td>
+        <td width="10%" align=center>t<sub>17</sub></td>
+        <td width="40%" align=left>Toma de Pieza A procesada de M<sub>2</sub> por parte de R<sub>3</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p18</td>
-        <td width="40%" align=left>Pieza A procesada en posesión de R3</td>
-        <td width="10%" align=center>t18</td>
-        <td width="40%" align=left>Toma de Pieza A procesada de M4 por parte de R3</td>
-    <tr valign="top">
-        <td width="10%" align=center></td>
-        <td width="40%" align=left></td>
-        <td width="10%" align=center>t19</td>
-        <td width="40%" align=left>Desplazamiento de Pieza A a deposito O1 por parte de R3</td>
+        <td width="10%" align=center>p<sub>18</sub></td>
+        <td width="40%" align=left>Pieza A procesada en posesión de R<sub>3</sub></td>
+        <td width="10%" align=center>t<sub>18</sub></td>
+        <td width="40%" align=left>Toma de Pieza A procesada de M<sub>4</sub> por parte de R<sub>3</sub></td>
     <tr valign="top">
         <td width="10%" align=center></td>
         <td width="40%" align=left></td>
-        <td width="10%" align=center></td>
-        <td width="40%" align=left></td>
-    <tr valign="top">
-        <td width="10%" align=center>p20</td>
-        <td width="40%" align=left>p20: Pieza B esperando en deposito de entrada I2 | Pieza B procesada en deposito de salida O2</td>
-        <td width="10%" align=center>t21</td>
-        <td width="40%" align=left>Selección de Pieza B de deposito I2 por R2</td>
-    <tr valign="top">
-        <td width="10%" align=center>p21</td>
-        <td width="40%" align=left>Pieza B en posesión de R2</td>
-        <td width="10%" align=center>t22</td>
-        <td width="40%" align=left>Carga de Pieza B en M2 por R2 para Procesamiento 1</td>
-    <tr valign="top">
-        <td width="10%" align=center>p22</td>
-        <td width="40%" align=left>Pieza B en máquina M2 en Procesamiento 1</td>
-        <td width="10%" align=center>t23</td>
-        <td width="40%" align=left>t23: Toma de Pieza B procesada de M2 por parte de R2</td>
-    <tr valign="top">
-        <td width="10%" align=center>p23</td>
-        <td width="40%" align=left>Pieza B procesada en posesión de R2</td>
-        <td width="10%" align=center>t24</td>
-        <td width="40%" align=left>Desplazamiento de Pieza B a deposito O2 por parte de R2</td>
+        <td width="10%" align=center>t<sub>19</sub></td>
+        <td width="40%" align=left>Desplazamiento de Pieza A a deposito O<sub>1</sub> por parte de R<sub>3</sub></td>
     <tr valign="top">
         <td width="10%" align=center></td>
         <td width="40%" align=left></td>
         <td width="10%" align=center></td>
         <td width="40%" align=left></td>
     <tr valign="top">
-        <td width="10%" align=center>p30</td>
-        <td width="40%" align=left>Pieza C esperando en deposito de entrada I3 | Pieza C procesada en deposito de salida O3</td>
-        <td width="10%" align=center>t31</td>
-        <td width="40%" align=left>Selección de Pieza C de deposito I3 por R3</td>
+        <td width="10%" align=center>p<sub>20</sub></td>
+        <td width="40%" align=left>p<sub>20</sub>: Pieza B esperando en deposito de entrada I<sub>2</sub> | Pieza B procesada en deposito de salida O<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>21</sub></td>
+        <td width="40%" align=left>Selección de Pieza B de deposito I<sub>2</sub> por R<sub>2</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p31</td>
-        <td width="40%" align=left>Pieza C en posesión de R3</td>
-        <td width="10%" align=center>t32</td>
-        <td width="40%" align=left>Carga de Pieza C en M4 por R1 para Procesamiento 1</td>
+        <td width="10%" align=center>p<sub>21</sub></td>
+        <td width="40%" align=left>Pieza B en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>22</sub></td>
+        <td width="40%" align=left>Carga de Pieza B en M<sub>2</sub> por R<sub>2</sub> para Procesamiento 1</td>
     <tr valign="top">
-        <td width="10%" align=center>p32</td>
-        <td width="40%" align=left>Pieza C en máquina M4 en Procesamiento 1</td>
-        <td width="10%" align=center>t33</td>
-        <td width="40%" align=left>Toma de Pieza C procesada de M4 por parte de R2</td>
+        <td width="10%" align=center>p<sub>22</sub></td>
+        <td width="40%" align=left>Pieza B en máquina M<sub>2</sub> en Procesamiento 1</td>
+        <td width="10%" align=center>t<sub>23</sub></td>
+        <td width="40%" align=left>t<sub>23</sub>: Toma de Pieza B procesada de M<sub>2</sub> por parte de R<sub>2</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p33</td>
-        <td width="40%" align=left>Pieza C procesada en posesión de R2</td>
-        <td width="10%" align=center>t34</td>
-        <td width="40%" align=left>Carga de Pieza C en M3 por R2 para Procesamiento 2</td>
+        <td width="10%" align=center>p<sub>23</sub></td>
+        <td width="40%" align=left>Pieza B procesada en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>24</sub></td>
+        <td width="40%" align=left>Desplazamiento de Pieza B a deposito O<sub>2</sub> por parte de R<sub>2</sub></td>
     <tr valign="top">
-        <td width="10%" align=center>p34</td>
-        <td width="40%" align=left>Pieza C en máquina M3 en Procesamiento 2</td>
-        <td width="10%" align=center>t35</td>
-        <td width="40%" align=left>Toma de Pieza C procesada de M3 por parte de R1</td>
+        <td width="10%" align=center></td>
+        <td width="40%" align=left></td>
+        <td width="10%" align=center></td>
+        <td width="40%" align=left></td>
     <tr valign="top">
-        <td width="10%" align=center>p35</td>
-        <td width="40%" align=left>Pieza C procesada en posesión de R1</td>
-        <td width="10%" align=center>t36</td>
-        <td width="40%" align=left>Desplazamiento de Pieza C a deposito O3 por parte de R1</td></table>
+        <td width="10%" align=center>p<sub>30</sub></td>
+        <td width="40%" align=left>Pieza C esperando en deposito de entrada I<sub>3</sub> | Pieza C procesada en deposito de salida O<sub>3</sub></td>
+        <td width="10%" align=center>t<sub>31</sub></td>
+        <td width="40%" align=left>Selección de Pieza C de deposito I<sub>3</sub> por R<sub>3</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>31</sub></td>
+        <td width="40%" align=left>Pieza C en posesión de R<sub>3</sub></td>
+        <td width="10%" align=center>t<sub>32</sub></td>
+        <td width="40%" align=left>Carga de Pieza C en M<sub>4</sub> por R<sub>1</sub> para Procesamiento 1</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>32</sub></td>
+        <td width="40%" align=left>Pieza C en máquina M<sub>4</sub> en Procesamiento 1</td>
+        <td width="10%" align=center>t<sub>33</sub></td>
+        <td width="40%" align=left>Toma de Pieza C procesada de M<sub>4</sub> por parte de R<sub>2</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>33</sub></td>
+        <td width="40%" align=left>Pieza C procesada en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>t<sub>34</sub></td>
+        <td width="40%" align=left>Carga de Pieza C en M<sub>3</sub> por R<sub>2</sub> para Procesamiento 2</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>34</sub></td>
+        <td width="40%" align=left>Pieza C en máquina M<sub>3</sub> en Procesamiento 2</td>
+        <td width="10%" align=center>t<sub>35</sub></td>
+        <td width="40%" align=left>Toma de Pieza C procesada de M<sub>3</sub> por parte de R<sub>1</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>35</sub></td>
+        <td width="40%" align=left>Pieza C procesada en posesión de R<sub>1</sub></td>
+        <td width="10%" align=center>t<sub>36</sub></td>
+        <td width="40%" align=left>Desplazamiento de Pieza C a deposito O<sub>3</sub> por parte de R<sub>1</sub></td></table>
    
 ###Recursos
 |Plaza|Descripción|
 |:--:|:--|
-|m1|Máquina 1|
-|m2|Máquina 2|
-|m3|Máquina 3|
-|m4|Máquina 4|
-|r1|Robot 1|
-|r2|Robot 2|
-|r3|Robot 3|
+|m<sub>1</sub>|Máquina 1|
+|m<sub>2</sub>|Máquina 2|
+|m<sub>3</sub>|Máquina 3|
+|m<sub>4</sub>|Máquina 4|
+|r<sub>1</sub>|Robot 1|
+|r<sub>2</sub>|Robot 2|
+|r<sub>3</sub>|Robot 3|
 
 
