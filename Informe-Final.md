@@ -19,7 +19,11 @@ Con el fin de mostrar en nuestro modelo los diferentes papeles que una transici�
 3. Transiciones <b>SYCO</b>. Son el resto de transiciones, y no tienen significado temporal explícito asociado. Su disparo será inmediato, lo que supone un intervalo temporal implícito de [0,0]. Dibujaremos este tipo de transición con un segmento negro delgado.
 
 <H3>Unidades de ejecución</H3>
+Como consecuencia de la anterior clasificación distinguiremos entre tres unidades de ejecución:
 
+1. Unidad <b>CODE</b>: la formada por una transición CODE y sus lugares de entrada que modelará la ejecución de un cierto código en el sistema; esta unidad comenzará a ejecutarse cuando se sensibilice su transición, estará en ejecución mientras sus lugares de entrada permanezcan marcados, y terminará en un instante determinado por su intervalo temporal, o si deja de estar sensibilizada (abortada).
+2. Unidad <b>TIME</b>: la integrada por una transición TIME y sus lugares de entrada, que corresponderá a la posible ocurrencia de un evento temporal; la unidad se ejecutará cuando transcurra la cantidad de tiempo especificada por su intervalo temporal, siempre que la transición permanezca sensibilizada de forma continuada durante esa cantidad de tiempo.
+3. Unidad <b>SYCO</b>: la formada por una transición SYCO que representa acciones de control o sincronización; se ejecuta inmediatamente en el momento en que se detecta su sensibilización.
 
 ###Plazas y Transiciones
 
