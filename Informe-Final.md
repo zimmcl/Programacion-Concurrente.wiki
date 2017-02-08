@@ -1,29 +1,30 @@
 <H3>Formalismo a utilizar durante el trabajo</H3>
-La elección de las RdPT conlleva que se asuma una semántica de <i>tiempo de sensibilización</i> (el parámetro temporal determina el tiempo que ha de transcurrir desde que una transición queda sensibilizada hasta que se dispara, procediéndose entonces a la retirada y colocación de marcas de forma atómica) y de <i>tiempo fuerte</i> (se especifica un intervalo de tiempo en el cual el disparo debe producirse). Con el fin de reducir aún más el indeterminismo en el modelo base consideramos el uso de las siguientes extensiones:
+<p align=justify>La elección de las RdPT conlleva que se asuma una semántica de <i>tiempo de sensibilización</i> (el parámetro temporal determina el tiempo que ha de transcurrir desde que una transición queda sensibilizada hasta que se dispara, procediéndose entonces a la retirada y colocación de marcas de forma atómica) y de <i>tiempo fuerte</i> (se especifica un intervalo de tiempo en el cual el disparo debe producirse). Con el fin de reducir aún más el indeterminismo en el modelo base consideramos el uso de las siguientes extensiones:
 * Eventualmente asociaremos predicados a las transiciones, que condicionarán el disparo de las mismas (políticas). Los predicados dependerán de datos del sistema que no serán explicitamente representados en la red.
 * Podremos asignar prioridades a las transiciones, que serán utilizadas para resolver conflictos.
-* Para las transiciones que no tengan asociado un intervalo de disparo explícito supondremos un intervalo de [0,0], es decir el disparo será inmediato.
+* Para las transiciones que no tengan asociado un intervalo de disparo explícito supondremos un intervalo de [0,0], es decir el disparo será inmediato.</p>
 
 <H3>Modelado de sistemas mediante RdPT</H3>
-En el modelado de sistemas es preciso representar de manera no ambigua determinados aspectos como los siguientes:
+<p align=justify>En el modelado de sistemas es preciso representar de manera no ambigua determinados aspectos como los siguientes:</p>
+
 * Eventos a los que debe responder el sistema.
 * Los patrones temporales que rigen estos eventos, es decir, su periodicidad o aperiodicidad.
 * Las acciones activadas por estos eventos y sus características temporales.
 * Las interacciones entre las distintas acciones, que pueden consistir en sincronizaciones, comunicaciones, relaciones de precedencia u otras.
 
 <H3>Tipos de transiciones. Unidades de ejecución</H3>
-Con el fin de mostrar en nuestro modelo los diferentes papeles que una transición puede representar, y con el propósito último de hacer más clara la generación de código, vamos a distinguir tres tipos de transiciones que, junto con sus lugares de entrada, conformarán los elementos de modelado o <i>unidades de ejecución</i> básicos. Los tipos de transiciones son los siguientes:
+<p align=justify>Con el fin de mostrar en nuestro modelo los diferentes papeles que una transición puede representar, y con el propósito último de hacer más clara la generación de código, vamos a distinguir tres tipos de transiciones que, junto con sus lugares de entrada, conformarán los elementos de modelado o <i>unidades de ejecución</i> básicos. Los tipos de transiciones son los siguientes:
 
 1. Transiciones <b>CODE</b>. Cada una de estas transiciones junto con sus lugares de entrada representan una actividad desarrollada por el sistema. Este código comenzará a ejecutarse en el momento en que la transición sea sensibilizada, es decir, todos sus lugares de entrada estén marcados. Este tipo de transiciones están marcadas con dos valores temporales [<i>a</i>,<i>b</i>]. En el modelo, el significado de estos valores está asociado al tiempo de cómputo del código que representa. En el mejor caso la ejecución durará <i>a</i> y en el peor <i>b</i>. La finalización de la ejecución está representada por el disparo de la transición. Por lo tanto, la ejecución de la actividad asociada ocupa un tiempo entre [<i>a</i>,<i>b</i>]. Dibujaremos una transición CODE con un rectángulo de color negro.
 2. Transiciones <b>TIME</b>. Son transiciones asociadas a alguna actividad temporal. Están etiquetadas con un intervalo temporal, si bien en este caso es puntual [<i>a</i>,<i>a</i>], donde <i>a</i> representa el instante, a partir del de sensibilización de la transición, en el que se producirá el evento. Dibujaremos este tipo de transición con un rectángulo de color blanco.
-3. Transiciones <b>SYCO</b>. Son el resto de transiciones, y no tienen significado temporal explícito asociado. Su disparo será inmediato, lo que supone un intervalo temporal implícito de [0,0]. Dibujaremos este tipo de transición con un segmento negro delgado.
+3. Transiciones <b>SYCO</b>. Son el resto de transiciones, y no tienen significado temporal explícito asociado. Su disparo será inmediato, lo que supone un intervalo temporal implícito de [0,0]. Dibujaremos este tipo de transición con un segmento negro delgado.</p>
 
 <H3>Unidades de ejecución</H3>
-Como consecuencia de la anterior clasificación distinguiremos entre tres unidades de ejecución:
+<p align=justify>Como consecuencia de la anterior clasificación distinguiremos entre tres unidades de ejecución:
 
 1. Unidad <b>CODE</b>: la formada por una transición CODE y sus lugares de entrada que modelará la ejecución de un cierto código en el sistema; esta unidad comenzará a ejecutarse cuando se sensibilice su transición, estará en ejecución mientras sus lugares de entrada permanezcan marcados, y terminará en un instante determinado por su intervalo temporal, o si deja de estar sensibilizada (abortada).
 2. Unidad <b>TIME</b>: la integrada por una transición TIME y sus lugares de entrada, que corresponderá a la posible ocurrencia de un evento temporal; la unidad se ejecutará cuando transcurra la cantidad de tiempo especificada por su intervalo temporal, siempre que la transición permanezca sensibilizada de forma continuada durante esa cantidad de tiempo.
-3. Unidad <b>SYCO</b>: la formada por una transición SYCO que representa acciones de control o sincronización; se ejecuta inmediatamente en el momento en que se detecta su sensibilización.
+3. Unidad <b>SYCO</b>: la formada por una transición SYCO que representa acciones de control o sincronización; se ejecuta inmediatamente en el momento en que se detecta su sensibilización.</p>
 
 ###Plazas y Transiciones
 
