@@ -16,7 +16,10 @@ Con el fin de mostrar en nuestro modelo los diferentes papeles que una transici�
 
 1. Transiciones <b>CODE</b>. Cada una de estas transiciones junto con sus lugares de entrada representan una actividad desarrollada por el sistema. Este código comenzará a ejecutarse en el momento en que la transición sea sensibilizada, es decir, todos sus lugares de entrada estén marcados. Este tipo de transiciones están marcadas con dos valores temporales [<i>a</i>,<i>b</i>]. En el modelo, el significado de estos valores está asociado al tiempo de cómputo del código que representa. En el mejor caso la ejecución durará <i>a</i> y en el peor <i>b</i>. La finalización de la ejecución está representada por el disparo de la transición. Por lo tanto, la ejecución de la actividad asociada ocupa un tiempo entre [<i>a</i>,<i>b</i>]. Dibujaremos una transición CODE con un rectángulo de color negro.
 2. Transiciones <b>TIME</b>. Son transiciones asociadas a alguna actividad temporal. Están etiquetadas con un intervalo temporal, si bien en este caso es puntual [<i>a</i>,<i>a</i>], donde <i>a</i> representa el instante, a partir del de sensibilización de la transición, en el que se producirá el evento. Dibujaremos este tipo de transición con un rectángulo de color blanco.
-3. Transiciones <b>SYCO</b>.
+3. Transiciones <b>SYCO</b>. Son el resto de transiciones, y no tienen significado temporal explícito asociado. Su disparo será inmediato, lo que supone un intervalo temporal implícito de [0,0]. Dibujaremos este tipo de transición con un segmento negro delgado.
+
+<H3>Unidades de ejecución</H3>
+
 
 ###Plazas y Transiciones
 
