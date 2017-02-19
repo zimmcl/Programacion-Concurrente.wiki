@@ -6,26 +6,25 @@
 
 ###2.1 Introducción
 <p align=justify>Una Red de Petri (RdP) es un modelo gráfico bipartito, formal y abstracto para describir y analizar el flujo de información. Conforma una herramienta matemática que puede aplicarse especialmente a los sistemas paralelos que requieran simulación y modelado de la concurrencia en los recursos compartidos.</p>
-Los siguientes elementos conforman una RdP:   
- * <i>Plazas</i>: graficados por un círculo, permiten representar estados parciales del sistema y toman valores enteros.
- * <i>Token</i>: representan el valor específico de un estado parcial o plaza, interpretándose como recursos. El número y ubicación en las plazas varían dinámicamente en función de la ejecución de la red.
- * <i>Transiciones</i>: graficadas por segmento rectos, representan el conjunto de sucesos que provocan la modificación de los estados del sistema.
- * <i>Arcos dirigidos</i>: indican las conexiones entre lugares y transiciones, siendo esta asociación bidireccional, de plaza(s) a transición(es) o de transición(es) a plaza(s).
- * <i>Peso</i>: número entero asociado a cada arco, que indica la cantidad de tokens que se consumen o generan al atravesarlo. Los arcos que no especifican un peso, se suponen con peso unitario.
+Los siguientes elementos conforman una RdP:  
+ * <p align=justify> <i>Plazas</i>: graficados por un círculo, permiten representar estados parciales del sistema y toman valores enteros.
+ * <p align=justify> <i>Token</i>: representan el valor específico de un estado parcial o plaza, interpretándose como recursos. El número y ubicación en las plazas varían dinámicamente en función de la ejecución de la red.
+ * <p align=justify> <i>Transiciones</i>: graficadas por segmento rectos, representan el conjunto de sucesos que provocan la modificación de los estados del sistema.
+ * <p align=justify> <i>Arcos dirigidos</i>: indican las conexiones entre lugares y transiciones, siendo esta asociación bidireccional, de plaza(s) a transición(es) o de transición(es) a plaza(s).
+ * <p align=justify> <i>Peso</i>: número entero asociado a cada arco, que indica la cantidad de tokens que se consumen o generan al atravesarlo. Los arcos que no especifican un peso, se suponen con peso unitario.</p>
 
 ###2.2 Definiciones matemáticas de las Redes de Petri
 A los fines del trabajo práctico definimos a la RdPT (red de Petri temporal) como una tupla N\<P, T, F; Pre, Post; Mo; CIS>, donde:
-
- 1. P = {P1, P2, P3, Pm}, conjunto finito y no vacío de lugares
- 2. T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiciones
- 3. P intersecion T = vacio
- 4. P union T != vacio
- 5. F : (P x T)union(T x P)->{0,1,2,3,...}, conjunto de arcos ponderados (relación de flujo)
- 6. Pre (I-): P x T -> N, matriz de incidencia negativa. Esta matriz es de dimensión mxn y representa los pesos de los arcos que ingresan desde las plazas P a las transiciones T
- 7. Post (I+) T x P -> N, matriz de incidencia positiva. Esta matriz es de dimensión mxn y representa los pesos de los arcos que salen desde las transiciones T hacia las plazas P
- 8. A partir de las dos últimas definiciones se obtiene la matriz de incidencia: I = I+ - I-
- 9. Mo es la función de marcado inicial Mo : P->N
- 10. CIS es una correspondencia de intervalos estáticos, CIS : T->Q+ x (Q+ union inf), donde Q+ es el conjunto de los números racionales positivos junto con el cero. Esto último asocia a cada transición un par (CIS(ti) = (ai, bi)), que define un intervalo temporal, por lo que se debe verificar: 0<=ai<=inf, 0<=bi<=inf, y ai<=bi si bi!=inf ó ai<bi si bi=inf
+ 1. <p align=justify> P = {P1, P2, P3, Pm}, conjunto finito y no vacío de lugares
+ 2. <p align=justify> T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiciones
+ 3. <p align=justify> P intersecion T = vacio
+ 4. <p align=justify> P union T != vacio
+ 5. <p align=justify> F : (P x T)union(T x P)->{0,1,2,3,...}, conjunto de arcos ponderados (relación de flujo)
+ 6. <p align=justify> Pre (I-): P x T -> N, matriz de incidencia negativa. Esta matriz es de dimensión mxn y representa los pesos de los arcos que ingresan desde las plazas P a las transiciones T
+ 7. <p align=justify> Post (I+) T x P -> N, matriz de incidencia positiva. Esta matriz es de dimensión mxn y representa los pesos de los arcos que salen desde las transiciones T hacia las plazas P
+ 8. <p align=justify> A partir de las dos últimas definiciones se obtiene la matriz de incidencia: I = I+ - I-
+ 9. <p align=justify> Mo es la función de marcado inicial Mo : P->N
+ 10. <p align=justify> CIS es una correspondencia de intervalos estáticos, CIS : T->Q+ x (Q+ union inf), donde Q+ es el conjunto de los números racionales positivos junto con el cero. Esto último asocia a cada transición un par (CIS(ti) = (ai, bi)), que define un intervalo temporal, por lo que se debe verificar: 0<=ai<=inf, 0<=bi<=inf, y ai<=bi si bi!=inf ó ai<bi si bi=inf </p>
 
 
 <H3>2.3 Formalismo a utilizar durante el trabajo</H3>
