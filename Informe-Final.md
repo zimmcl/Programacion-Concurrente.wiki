@@ -17,8 +17,15 @@ Los siguientes elementos conforman una RdP:
 A los fines del trabajo práctico definimos a la RdPT (red de Petri temporal) como una tupla N\<P, T, F; Pre, Post; Mo; CIS>, donde:
 
  1. P = {P1, P2, P3, Pm}, conjunto finito y no vacío de lugares
- 2. T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiones
+ 2. T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiciones
  3. P intersecion T = vacio
+ 4. P union T != vacio
+ 5. F : (P x T)union(T x P)->{0,1,2,3,...}, conjunto de arcos ponderados (relación de flujo)
+ 6. Pre (I-): P x T -> N, matriz de incidencia negativa. Esta matriz es de dimensión mxn y representa los pesos de los arcos que ingresan desde las plazas P a las transiciones T
+ 7. Post (I+) T x P -> N, matriz de incidencia positiva. Esta matriz es de dimensión mxn y representa los pesos de los arcos que salen desde las transiciones T hacia las plazas P
+ 8. A partir de las dos últimas definiciones se obtiene la matriz de incidencia: I = I+ - I-
+ 9. Mo es la función de marcado inicial Mo : P->N
+ 10. CIS es una correspondencia de intervalos estáticos, CIS : T->Q+ x (Q+ union inf), donde Q+ es el conjunto de los números racionales positivos junto con el cero. Esto último asocia a cada transición un par (CIS(ti) = (ai, bi)), que define un intervalo temporal, por lo que se debe verificar: 0<=ai<=inf, 0<=bi<=inf, y ai<=bi si bi!=inf ó ai<bi si bi=inf
 
 
 <H3>Formalismo a utilizar durante el trabajo</H3>
