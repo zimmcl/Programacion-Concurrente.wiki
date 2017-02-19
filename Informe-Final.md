@@ -1,19 +1,24 @@
 <h1 align=center>Sistema de manufacturación robotizado</h1>
 
-###Objetivo
+###1. Objetivo
 <p align=justify> Parametrizar un problema a través de las redes de Petri, para luego construir y ejecutar un framework asociado en lenguaje Java.</p>   
 <p align=justify>El sistema a resolver, es el de un sistema de manufacturación roborizado consistente de tres robots y cuatro máquinas que procesan tres tipos de piezas diferentes.</p>
 
-###Introducción
+###2.1 Introducción
 <p align=justify>Una Red de Petri (RdP) es un modelo gráfico bipartito, formal y abstracto para describir y analizar el flujo de información. Conforma una herramienta matemática que puede aplicarse especialmente a los sistemas paralelos que requieran simulación y modelado de la concurrencia en los recursos compartidos.</p>
 Los siguientes elementos conforman una RdP:   
  * <i>Plazas</i>: graficados por un círculo, permiten representar estados parciales del sistema y toman valores enteros.
  * <i>Token</i>: representan el valor específico de un estado parcial o plaza, interpretándose como recursos. El número y ubicación en las plazas varían dinámicamente en función de la ejecución de la red.
  * <i>Transiciones</i>: graficadas por segmento rectos, representan el conjunto de sucesos que provocan la modificación de los estados del sistema.
- * <i>Arcos dirigidos</i>: indican las conexiones entre lugares y transiciones, siendo esta asociación bidireccional, de plaza(s) a transicion(es) o de transicion(es) a plaza(s).
+ * <i>Arcos dirigidos</i>: indican las conexiones entre lugares y transiciones, siendo esta asociación bidireccional, de plaza(s) a transición(es) o de transición(es) a plaza(s).
  * <i>Peso</i>: número entero asociado a cada arco, que indica la cantidad de tokens que se consumen o generan al atravesarlo. Los arcos que no especifican un peso, se suponen con peso unitario.
 
-###Definiciones matemáticas de las Redes de Petri
+###2.2 Definiciones matemáticas de las Redes de Petri
+A los fines del trabajo práctico definimos a la RdPT (red de Petri temporal) como una tupla N\<P, T, F; Pre, Post; Mo; CIS>, donde:
+
+ 1. P = {P1, P2, P3, Pm}, conjunto finito y no vacío de lugares
+ 2. T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiones
+ 3. P intersecion T = vacio
 
 
 <H3>Formalismo a utilizar durante el trabajo</H3>
