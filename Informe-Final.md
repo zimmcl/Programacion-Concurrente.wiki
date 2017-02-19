@@ -1,3 +1,21 @@
+<h1 align=center>Sistema de manufacturación robotizado</h1>
+
+###Objetivo
+<p align=justify> Parametrizar un problema a través de las redes de Petri, para luego construir y ejecutar un framework asociado en lenguaje Java.</p>   
+<p align=justify>El sistema a resolver, es el de un sistema de manufacturación roborizado consistente de tres robots y cuatro máquinas que procesan tres tipos de piezas diferentes.</p>
+
+###Introducción
+<p align=justify>Una Red de Petri (RdP) es un modelo gráfico bipartito, formal y abstracto para describir y analizar el flujo de información. Conforma una herramienta matemática que puede aplicarse especialmente a los sistemas paralelos que requieran simulación y modelado de la concurrencia en los recursos compartidos.</p>
+Los siguientes elementos conforman una RdP:   
+ * <i>Plazas</i>: graficados por un círculo, permiten representar estados parciales del sistema y toman valores enteros.
+ * <i>Token</i>: representan el valor específico de un estado parcial o plaza, interpretándose como recursos. El número y ubicación en las plazas varían dinámicamente en función de la ejecución de la red.
+ * <i>Transiciones</i>: graficadas por segmento rectos, representan el conjunto de sucesos que provocan la modificación de los estados del sistema.
+ * <i>Arcos dirigidos</i>: indican las conexiones entre lugares y transiciones, siendo esta asociación bidireccional, de plaza(s) a transicion(es) o de transicion(es) a plaza(s).
+ * <i>Peso</i>: número entero asociado a cada arco, que indica la cantidad de tokens que se consumen o generan al atravesarlo. Los arcos que no especifican un peso, se suponen con peso unitario.
+
+###Definiciones matemáticas de las Redes de Petri
+
+
 <H3>Formalismo a utilizar durante el trabajo</H3>
 <p align=justify>La elección de las RdPT conlleva que se asuma una semántica de <i>tiempo de sensibilización</i> (el parámetro temporal determina el tiempo que ha de transcurrir desde que una transición queda sensibilizada hasta que se dispara, procediéndose entonces a la retirada y colocación de marcas de forma atómica) y de <i>tiempo fuerte</i> (se especifica un intervalo de tiempo en el cual el disparo debe producirse). Con el fin de reducir aún más el indeterminismo en el modelo base consideramos el uso de las siguientes extensiones:</p>
 
