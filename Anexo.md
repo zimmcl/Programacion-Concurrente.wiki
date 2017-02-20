@@ -2,20 +2,20 @@
 <p align="center">
 <img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M219.png" width="750" height="500"</p>
 Se produce interbloqueo ya que:
- 1. Para disparar t10 se necesita de r1 actualmente ocupado con transporte de Pieza A.
- 2. Para disparar t11 se necesita de m1, actualmente ocupada en el procesamiento de otra pieza A en alternativa 1.
- 3. Para disparar t12 se necesita de m3, actualmente ocupada en el procesamiento de otra pieza A en alternativa 2.
- 4. Para disparar t13 se necesita de r2 actualmente ocupado con transporte de Pieza C.
- 5. Para disparar t14 se necesita de r2 actualmente ocupado con transporte de Pieza C.
- 6. Para disparar t15 se necesita de pieza A en alternativa 1 preprocesada, imposibilitado debido al no disparo de d).
- 7. Para disparar t16 se necesita de pieza A en alternativa 2 preprocesada, imposibilitado debido al no disparo de e).
- 8. Para disparar t17 se necesita de pieza A procesada, imposibilitado debido al no disparo de f).
- 9. Para disparar t18 se necesita de pieza A procesada, imposibilitado debido al no disparo de g).
- 10. Para disparar t21 se necesita de r2 actualmente ocupado con transporte de pieza C.
- 11. Para disparar t22 se necesita de pieza B en línea de producción, inexistente debido al no disparo de j).
- 12. Para disparar t31 se necesita de pieza C, actualmente línea de producción ocupada.
- 13. Para disparar t32 se necesita de pieza C en línea de producción, inexistente debido a l).
- 14. Para disparar t34 se necesita de m3, actualmente ocupado en producción de pieza A mediante alternativa 2.
+ 1. Para disparar t<sub>10</sub> se necesita de r<sub>1</sub>, actualmente ocupado con el transporte de Pieza A.
+ 2. Para disparar t<sub>11</sub> se necesita de m<sub>1</sub>, actualmente ocupada en el procesamiento de otra pieza A en alternativa 1.
+ 3. Para disparar t<sub>12</sub> se necesita de m<sub>3</sub>, actualmente ocupada en el procesamiento de otra pieza A en alternativa 2.
+ 4. Para disparar t<sub>13</sub> se necesita de r<sub>2</sub>, actualmente ocupado con el transporte de Pieza C.
+ 5. Para disparar t<sub>14</sub> se necesita de r<sub>2</sub>, actualmente ocupado con el transporte de Pieza C.
+ 6. Para disparar t<sub>15</sub> se necesita de pieza A en alternativa 1 preprocesada, imposibilitado debido al no disparo de 4).
+ 7. Para disparar t<sub>16</sub> se necesita de pieza A en alternativa 2 preprocesada, imposibilitado debido al no disparo de 5).
+ 8. Para disparar t<sub>17</sub> se necesita de pieza A procesada, imposibilitado debido al no disparo de 6).
+ 9. Para disparar t<sub>18</sub> se necesita de pieza A procesada, imposibilitado debido al no disparo de 7).
+ 10. Para disparar t<sub>21</sub> se necesita de r<sub>2</sub>, actualmente ocupado con el transporte de pieza C.
+ 11. Para disparar t<sub>22</sub> se necesita de pieza B en línea de producción, inexistente debido al no disparo de 10).
+ 12. Para disparar t<sub>31</sub> se necesita de pieza C, actualmente línea de producción ocupada.
+ 13. Para disparar t<sub>32</sub> se necesita de pieza C en línea de producción, inexistente debido a 12).
+ 14. Para disparar t<sub>34</sub> se necesita de m<sub>3</sub>, actualmente ocupado en producción de pieza A mediante alternativa 2.
 
 --
 
