@@ -1,6 +1,6 @@
 ####Marcado 219
 <p align="center">
-<img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M219.png" width="800" height="540"</p>
+<img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M219.png" width="750" height="500"</p>
 Se produce interbloqueo ya que:
  1. Para disparar t10 se necesita de r1 actualmente ocupado con transporte de Pieza A.
  2. Para disparar t11 se necesita de m1, actualmente ocupada en el procesamiento de otra pieza A en alternativa 1.
