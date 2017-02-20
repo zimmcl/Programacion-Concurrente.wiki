@@ -15,16 +15,16 @@ Los siguientes elementos conforman una RdP:
 
 <H3>2.1 Definición matemática de la Red de Petri</H3>
 A los fines del trabajo práctico definimos a la RdPT (red de Petri temporal) como una tupla <code>N\<P, T, F; Pre, Post; Mo; CIS></code>, donde:
- 1. <p align=justify> P = {P1, P2, P3, Pm}, conjunto finito y no vacío de lugares
- 2. <p align=justify> T = {t1, t2, t3, tn}, conjunto finito y no vacío de transiciones
- 3. <p align=justify> P intersecion T = vacio
- 4. <p align=justify> P union T != vacio
- 5. <p align=justify> F : (P x T)union(T x P)->{0,1,2,3,...}, conjunto de arcos ponderados (relación de flujo)
- 6. <p align=justify> Pre (I-): P x T -> N, matriz de incidencia negativa. Esta matriz es de dimensión mxn y representa los pesos de los arcos que ingresan desde las plazas P a las transiciones T
- 7. <p align=justify> Post (I+) T x P -> N, matriz de incidencia positiva. Esta matriz es de dimensión mxn y representa los pesos de los arcos que salen desde las transiciones T hacia las plazas P
- 8. <p align=justify> A partir de las dos últimas definiciones se obtiene la matriz de incidencia: I = I+ - I-
- 9. <p align=justify> Mo es la función de marcado inicial Mo : P->N
- 10. <p align=justify> CIS es una correspondencia de intervalos estáticos, CIS : T->Q+ x (Q+ union inf), donde Q+ es el conjunto de los números racionales positivos junto con el cero. Esto último asocia a cada transición un par (CIS(ti) = (ai, bi)), que define un intervalo temporal, por lo que se debe verificar: 0<=ai<=inf, 0<=bi<=inf, y ai<=bi si bi!=inf ó ai<bi si bi=inf </p>
+ 1. <p align=justify> P = {P<sub>1</sub>, P<sub>2</sub>, P<sub>3</sub>, P<sub>m</sub>}, conjunto finito y no vacío de lugares
+ 2. <p align=justify> T = {t<sub>1</sub>, t<sub>2</sub>, t<sub>3</sub>, t<sub>n</sub>}, conjunto finito y no vacío de transiciones
+ 3. <p align=justify> P ∩ T = Ø
+ 4. <p align=justify> P ∪ T ≠ Ø
+ 5. <p align=justify> F : (P x T)∪(T x P)→{0,1,2,3,...}, conjunto de arcos ponderados (relación de flujo)
+ 6. <p align=justify> Pre (I<sup>-</sup>): P x T → N, matriz de incidencia negativa. Esta matriz es de dimensión mxn y representa los pesos de los arcos que ingresan desde las plazas P a las transiciones T
+ 7. <p align=justify> Post (I<sup>+</sup>) T x P → N, matriz de incidencia positiva. Esta matriz es de dimensión mxn y representa los pesos de los arcos que salen desde las transiciones T hacia las plazas P
+ 8. <p align=justify> A partir de las dos últimas definiciones se obtiene la matriz de incidencia: I = I<sup>+</sup> - I<sup>-</sup>
+ 9. <p align=justify> M<sub>0</sub> es la función de marcado inicial M<sub>0</sub> : P→N
+ 10. <p align=justify> CIS es una correspondencia de intervalos estáticos, CIS : T→Q<sup>+</sup> x (Q<sup>+</sup> ∪ ∞), donde Q<sup>+</sup> es el conjunto de los números racionales positivos junto con el cero. Esto último asocia a cada transición un par (CIS(t<sub>i</sub>) = (α<sub>i</sub>, β<sub>i</sub>)), que define un intervalo temporal, por lo que se debe verificar: 0≤α<sub>i</sub>≤∞, 0≤β<sub>i</sub>≤∞, y α<sub>i</sub>≤β<sub>i</sub> si β<sub>i</sub>≠∞ ó α<sub>i</sub>\<bi si β<sub>i</sub>=∞ </p>
 
 
 <H3>2.2 Formalismo a utilizar durante el trabajo</H3>
