@@ -69,9 +69,11 @@ A los fines del trabajo práctico definimos a la RdPT (red de Petri temporal) co
 <p align=justify>La precedente notación se realizo con el objeto de facilitar la lectura y análisis de la red. El etiquetado presenta una o dos partes dependiendo si toma recurso (izquierda), devuelve recurso (derecha), o ambos en simultáneo, representando la flecha el arco que une la plaza con la transición.</p>
 
 <H3>3.1 Análisis de interbloqueo</H3>
-<p align=justify>Debido a que la configuración inicial de la red presentaba interbloqueo, se realizo un análisis de los sifones a los fines de imponerle restricciones a la red mediante plazas de control c<sub>i</sub>, garantizando de esta manera su normal funcionamiento.</p>
+<p align=justify>Debido a que la configuración inicial de la red presentaba interbloqueo, se realizo un análisis del árbol de alcanzabilidad buscando los nodos muertos a los fines de imponerle restricciones a la red mediante plazas de control c<sub>i</sub>, garantizando de esta manera su normal funcionamiento. Desarrollo en [[Anexo]]</p>
 
-{imagen de analisis de interbloqueo y de sifones}
+{imagen de RdP sin DL}
+
+La Figura 2 muestra como queda la red una vez impuestas las restricciones para evitar el interbloqueo.
 
 ###Plazas y Transiciones
 
