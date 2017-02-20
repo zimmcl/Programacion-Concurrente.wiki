@@ -77,7 +77,7 @@ Se produce interbloqueo ya que:
 
 ####Marcado 556
 <p align="center">
-<img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M556.png" width="800" height="540"</p>
+<img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M566.png" width="800" height="540"</p>
 Se produce interbloqueo ya que:
  1. ara disparar t10 se necesita de r1 actualmente ocupado con transporte de Pieza A.
  2. Para disparar t11 se necesita de m1, actualmente ocupada con el procesamiento de otra pieza A en alternativa 1. En adición a que cada plaza salvo p10 pueden contener como máximo 1 token.
