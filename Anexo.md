@@ -1,3 +1,8 @@
+<h3 align=center>Prevención de interbloqueo<h3>
+<p align=justify>El algoritmo empleado a continuación es sólo para RdP reversibles o parcialmente reversible. 
+Como primer paso se calcula el árbol de alcanzabilidad, para luego ser analizado en busca de estados (marcados) muertos (con interbloqueo). Una vez hallados los estados muertos se analizan todos los sifones mínimos críticos y se le adicionan plazas de control que son conectadas a las transiciones asociadas a las plazas de los sifones.</p> 
+<p align=justify>
+
 <h4 align=center>Marcado 219</h4>
 <p align="center">
 <img src="https://github.com/zimmcl/Programacion-Concurrente/blob/master/Imagenes/DL-M219.png" width="750" height="500"</p>
