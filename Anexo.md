@@ -1,7 +1,7 @@
 <h3 align=center>Prevención de interbloqueo<h3>
 <p align=justify>El algoritmo empleado a continuación es sólo para RdP reversibles o parcialmente reversible. 
 Como primer paso se calcula el árbol de alcanzabilidad, para luego ser analizado en busca de estados (marcados) muertos (con interbloqueo). Una vez hallados los estados muertos se analizan todos los sifones mínimos críticos y se le adicionan plazas de control que son conectadas a las transiciones asociadas a las plazas de los sifones.</p> 
-<p align=justify>
+<p align=justify>A partir de los resultados provistos del análisis de estados realizado mediante el software PIPE, se obtuvieron 12 estados (marcados) con interbloqueo: M219, M386, M392, M554, M566, M567, M677, M805, M806, M807, M848 y M849, cuyos análisis se presentan a continuación.</p>
 
 <h4 align=center>Marcado 219</h4>
 <p align="center">
@@ -208,3 +208,6 @@ Se produce interbloqueo ya que:
  8. Para disparar t18 se necesita de r3 actualmente ocupado con el transporte de Pieza C.
  9. Para disparar t21 se necesita de r2 actualmente ocupado con transporte de pieza A en alternativa 1.
  10. Para disparar t32 se necesita de m4, actualmente ocupada con el procesamiento de Pieza A en alternativa 2.
+
+<p align=justify>Una vez obtenidos los estados muertos de la RdP del sistema propuesto, se obtuvieron los sifones mínimos que presenta la red nuevamente con la herramienta PIPE y se los analizó asociándolos con los marcados que provocan interbloque en la red. La siguiente tabla muestra lo antes expuesto.</p>
+
