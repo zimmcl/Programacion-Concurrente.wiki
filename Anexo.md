@@ -211,3 +211,76 @@ Se produce interbloqueo ya que:
 
 <p align=justify>Una vez obtenidos los estados muertos de la RdP del sistema propuesto, se obtuvieron los sifones mínimos que presenta la red nuevamente con la herramienta PIPE y se los analizó asociándolos con los marcados que provocan interbloque en la red. La siguiente tabla muestra lo antes expuesto.</p>
 
+<table>
+    <tr valign="top">
+        <td width="60%" align=center><b>Sifón</b></td>
+        <td width="40%" align=center><b>Marcado</b></td>
+    <tr valign="top">
+        <td width="10%" align=center>{P18, P31, r3 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
+    <tr valign="top">
+        <td width="10%" align=center>{P14, P15, P21, P23, P33, r2 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
+    <tr valign="top">
+        <td width="10%" align=center>{P11, P35, r1 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
+    <tr valign="top">
+        <td width="10%" align=center>{m1, m2, m3, P15, P16, P23, P35, r1, r2 } </td>
+        <td width="40%" align=left>M386</td>
+    <tr valign="top">
+        <td width="10%" align=center>{m2, P15, P16, P23, P33, r2 } </td>
+        <td width="40%" align=left>M554</td>
+    <tr valign="top">
+        <td width="10%" align=center>{P20, P21, P22, P23 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
+    <tr valign="top">
+        <td width="10%" align=center>{m3, P13, P34 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>17</sub></td>
+        <td width="40%" align=left>Pieza A en máquina M<sub>4</sub> en Procesamiento 2</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>18</sub></td>
+        <td width="40%" align=left>Pieza A procesada en posesión de R<sub>3</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center></td>
+        <td width="40%" align=left></td>
+    <tr valign="top">
+        <td width="10%" align=center></td>
+        <td width="40%" align=left></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>20</sub></td>
+        <td width="40%" align=left>p<sub>20</sub>: Pieza B esperando en deposito de entrada I<sub>2</sub> | Pieza B procesada en deposito de salida O<sub>2</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>21</sub></td>
+        <td width="40%" align=left>Pieza B en posesión de R<sub>2</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>22</sub></td>
+        <td width="40%" align=left>Pieza B en máquina M<sub>2</sub> en Procesamiento 1</td>
+    </td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>23</sub></td>
+        <td width="40%" align=left>Pieza B procesada en posesión de R<sub>2</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center></td>
+        <td width="40%" align=left></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>30</sub></td>
+        <td width="40%" align=left>Pieza C esperando en deposito de entrada I<sub>3</sub> | Pieza C procesada en deposito de salida O<sub>3</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>31</sub></td>
+        <td width="40%" align=left>Pieza C en posesión de R<sub>3</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>32</sub></td>
+        <td width="40%" align=left>Pieza C en máquina M<sub>4</sub> en Procesamiento 1</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>33</sub></td>
+        <td width="40%" align=left>Pieza C procesada en posesión de R<sub>2</sub></td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>34</sub></td>
+        <td width="40%" align=left>Pieza C en máquina M<sub>3</sub> en Procesamiento 2</td>
+    <tr valign="top">
+        <td width="10%" align=center>p<sub>35</sub></td>
+        <td width="40%" align=left>Pieza C procesada en posesión de R<sub>1</sub></td>
+</table>
+
