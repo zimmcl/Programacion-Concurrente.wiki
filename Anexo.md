@@ -209,7 +209,7 @@ Se produce interbloqueo ya que:
  9. Para disparar t21 se necesita de r2 actualmente ocupado con transporte de pieza A en alternativa 1.
  10. Para disparar t32 se necesita de m4, actualmente ocupada con el procesamiento de Pieza A en alternativa 2.
 
-<p align=justify>Una vez obtenidos los estados muertos de la RdP del sistema propuesto, se obtuvieron los sifones mínimos que presenta la red nuevamente con la herramienta PIPE y se los analizó asociándolos con los marcados que provocan interbloque en la red. La siguiente tabla muestra lo antes expuesto.</p>
+<p align=justify>Una vez obtenidos los estados muertos de la RdP del sistema propuesto, se obtuvieron los sifones mínimos que presenta la red nuevamente con la herramienta PIPE y se los analizó asociándolos con los marcados que provocan interbloque en la red. Esto es que marcado provocan el vaciado del sifón. La siguiente tabla muestra lo antes expuesto.</p>
 
 <table>
     <tr valign="top">
@@ -237,26 +237,26 @@ Se produce interbloqueo ya que:
         <td width="10%" align=center>{m3, P13, P34 }</td>
         <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
     <tr valign="top">
-        <td width="10%" align=center>p<sub>17</sub></td>
-        <td width="40%" align=left>Pieza A en máquina M<sub>4</sub> en Procesamiento 2</td>
+        <td width="10%" align=center>{m4, P17, P32 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
     <tr valign="top">
-        <td width="10%" align=center>p<sub>18</sub></td>
-        <td width="40%" align=left>Pieza A procesada en posesión de R<sub>3</sub></td>
+        <td width="10%" align=center>{P30, P31, P32, P33, P34, P35 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
     <tr valign="top">
-        <td width="10%" align=center></td>
-        <td width="40%" align=left></td>
+        <td width="10%" align=center>{m2, m4, P16, P17, P23, P33, r2 }</td>
+        <td width="40%" align=left>M556</td>
     <tr valign="top">
-        <td width="10%" align=center></td>
-        <td width="40%" align=left></td>
+        <td width="10%" align=center>{m2, P16, P22 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
     <tr valign="top">
-        <td width="10%" align=center>p<sub>20</sub></td>
-        <td width="40%" align=left>p<sub>20</sub>: Pieza B esperando en deposito de entrada I<sub>2</sub> | Pieza B procesada en deposito de salida O<sub>2</sub></td>
+        <td width="10%" align=center>{m2, m3, m4, P16, P17, P23, P34, r2 } </td>
+        <td width="40%" align=left>M567</td>
     <tr valign="top">
-        <td width="10%" align=center>p<sub>21</sub></td>
-        <td width="40%" align=left>Pieza B en posesión de R<sub>2</sub></td>
+        <td width="10%" align=center>{m2, m3, P15, P16, P23, P34, r2 } </td>
+        <td width="40%" align=left>M</td>
     <tr valign="top">
-        <td width="10%" align=center>p<sub>22</sub></td>
-        <td width="40%" align=left>Pieza B en máquina M<sub>2</sub> en Procesamiento 1</td>
+        <td width="10%" align=center>{m1, P12 }</td>
+        <td width="40%" align=left>No aplica marcado. Es un P-Invariante</td>
     </td>
     <tr valign="top">
         <td width="10%" align=center>p<sub>23</sub></td>
