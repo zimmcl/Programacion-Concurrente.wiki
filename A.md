@@ -72,7 +72,7 @@ while(true)
 
 <p align="justify"><b>Instrucciones máquina</b>. El acceso a una posición de memoria excluye cualquier otro acceso a la misma posición. Con este fundamento, se han propuesto varias instrucciones máquina que llevan a cabo dos acciones atómicamente (único paso, sin interrupción) sobre una única posición de memoria con un único ciclo de búsqueda de instrucción. Durante la ejecución de la instrucción, el acceso a la posición de memoria se le bloquea a toda otra instrucción que referencie esa posición.</p>
 <ul>
-	<li><p align="justify"><b>Instrucción Test and Set Lock</b>. TSL es una instrucción máquina que realiza dos acciones: leer el contenido de una palabra de la memoria en un registro y almacenar un valor distinto de cero en dicha palabra de memoria. Al tratarse de una instrucción máquina, el procesador nos garantiza que la instrucción TSL es realizada sin ningún tipo de interrupción por parte de otro proceso, es decir las operaciones de lectura y escritura de la palabra tienen la garantía de ser indivisibles. Además, si nos encontramos en un sistema multiprocesador, ninguno de los demás procesadores tendrá acceso a la palabra hasta que termine de ejecutarse la instrucción. El procesador que ejecuta la instrucción TSL cierra el bus de la memoria para prohibir a los demás el acceso a la memoria hasta el término de la instrucción.</p></li>
+	<li><p align="justify"><b>Instrucción Test and Set Lock</b>. TSL es una instrucción máquina que realiza dos acciones: leer el contenido de una palabra de la memoria en un registro y almacenar un valor distinto de cero en dicha palabra de memoria. Al tratarse de una instrucción máquina, el procesador nos garantiza que la instrucción TSL es realizada sin ningún tipo de interrupción por parte de otro proceso, es decir las operaciones de lectura y escritura de la palabra tienen la garantía de ser indivisibles. Además, si nos encontramos en un sistema multiprocesador, ninguno de los demás procesadores tendrá acceso a la palabra hasta que termine de ejecutarse la instrucción. El procesador que ejecuta la instrucción TSL cierra el bus de la memoria para prohibir a los demás el acceso a la memoria hasta el término de la instrucción.</p></li></ul>
 
 ```java
 /*Mecanica de funcionamiento de la instrucción*/
@@ -115,9 +115,10 @@ void main()
 	return 0;
 }
 ```
+
 <p align="justify">La construcción <i>paralelos</i> (Proc(1), Proc(2),…,Proc(n)) inicia la ejecución concurrente de los n procesos, suspendiendo temporalmente la ejecución del programa principal. Una variable compartida <i>cerrojo</i> se inicializa a 0. El único proceso que puede entrar en su sección crítica es aquél que encuentra la variable <i>cerrojo</i> igual a 0. Todos los otros procesos que intenten entrar en su sección crítica caen en un modo de espera activa, no pudiendo hacer nada hasta obtener permiso para entrar en su sección crítica salvo comprobar la variable <i>cerrojo</i> para conseguir entrar.
 Cuando un proceso abandona su sección crítica, restablece la variable  <i>cerrojo</i> a 0; en este punto, a uno y sólo uno de los procesos en espera se le concederá accedo a su sección crítica.
-</p></ul>
+</p>
 
 <ul>
 	<li><p align="justify"><b>Instrucción Exchange</b>. Intercambia los contenidos de las direcciones de memoria <i>registro</i> y <i>memoria</i> de forma atómica. Los protocolos para solucionar el problema de la exclusión mutua usando esta instrucción utilizan:</p></li>
@@ -125,7 +126,7 @@ Cuando un proceso abandona su sección crítica, restablece la variable  <i>cerr
 		<li>Una variable compartida por todos los procesos que será la dirección de <i>memoria</i> inicializada en 0, en nuestra implementación la llamaremos <b>cerrojo</b>. </li>
 		<li>Una variable local <i>registro</i> inicializada en 1, en nuestra implemetanción la llamaremos <b>llave</b>.</li>
 	</p></ul>
-<p align="justify">Mediante esta solución un proceso puede entrar en su sección crítica si encuentra la variable cerrojo en 0 y excluye a los demás procesos de la sección crítica poniendo a dicha variable a 1.</p>
+<p align="justify">Mediante esta solución un proceso puede entrar en su sección crítica si encuentra la variable cerrojo en 0 y excluye a los demás procesos de la sección crítica poniendo a dicha variable a 1.</p></ul>
 
 ```java
 /*Mecanica de funcionamiento de la instrucción*/
@@ -164,7 +165,6 @@ void main()
 	return 0;
 }
 ```
-</ul>
 
 <H4>Ventajas y desventajas de la exclusión mutua mediante Hardware</H4>
 <b>Ventajas</b>:
