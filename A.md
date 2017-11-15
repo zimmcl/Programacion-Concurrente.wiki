@@ -1,4 +1,4 @@
-<h2 align="center"><font color="CornflowerBlue">Unidad 5: Concurrencia, exclusión mutua y sincronización</font>  <a href="www.google.com" target="_blank"> PDF</a></h2>
+<h2 align="center"><font color="CornflowerBlue">Unidad 5: Concurrencia, exclusión mutua y sincronización</font>  <a href="https://www.google.com" target="_blank"> PDF</a></h2>
 
 <p align="justify">Se descubre que el requisito básico para conseguir ofrecer procesos concurrentes es la capacidad de hacer imperar la exclusión mutua; esto es, la capacidad de impedir a cualquier proceso realizar una acción mientras se le haya permitido a otro.</p>
 
